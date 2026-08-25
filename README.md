@@ -38,7 +38,9 @@ Ensure you have [Node.js](https://nodejs.org/) installed on your system.
 ## 📸 API Testing Screenshots
 
 ### POST /posts Response (201 Created)
-![POST Request Screenshot](./screenshots/post_get-api.png)
+<img width="1438" height="894" alt="post_get-api" src="https://github.com/user-attachments/assets/c8959461-2b64-4eb3-9afc-a278da5a0fe6" />
+
 
 ### GET /posts/:id Response (200 OK)
-![GET Request Screenshot](./screenshots/get_get-api.png)   
+ <img width="1442" height="892" alt="get_get-api" src="https://github.com/user-attachments/assets/950290e9-1fd5-4787-bc9d-f8c2108e66fb" />
+ 
